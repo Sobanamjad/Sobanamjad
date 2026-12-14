@@ -76,6 +76,8 @@ class SobanAmjad:
 | Project | What it does | Stack |
 |---|---|---|
 | 🏭 [**Sales Data Pipeline**](https://github.com/Sobanamjad/sales-data-pipeline) | End-to-end ETL: validates 51K messy rows, quarantines bad records, loads a star-schema warehouse, runs SQL analytics | Python, Pandas, SQL, pytest, CI |
+| 🌤️ [**Weather ETL Pipeline**](https://github.com/Sobanamjad/Weather-Pipeline-ETL-dbt) | Automated daily ETL from Open-Meteo API →    | Neon PostgreSQL, dbt models (hourly/weekly/alerts), GitHub Actions cron, data quality tests | Python, dbt, PostgreSQL, GitHub Actions
+| 📊 [**Weather Analytics Dashboard**](https://weather-dashboard-hecp.vercel.app/) | Next.js dashboard consuming the weather pipeline's data — charts, summary cards, dark mode | Next.js, TypeScript, Tailwind, shadcn/ui, Recharts |
 | 💰 **Price Prediction Model** | Trained model served through a FastAPI endpoint | Scikit-learn, FastAPI, Pickle |
 | 📈 **Sales Prediction Model** | Sales forecasting with full cleaning and evaluation | Python, Pandas, NumPy |
 | 🧠 **Political Sentiment Analyser** *(in progress)* | NLP text classification with a web frontend | Scikit-learn, Next.js |
