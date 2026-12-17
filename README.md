@@ -25,7 +25,7 @@
 class SobanAmjad:
     role      = "Data Engineer (ex Full-Stack Developer)"
     company   = "Hibitech"
-    experience = "3+ years building production apps on PostgreSQL & MySQL"
+    experience = "4+ years building production apps on PostgreSQL & MySQL"
     focus     = ["ETL/ELT pipelines", "Data modeling", "Data quality", "ML basics"]
     learning  = ["Airflow", "dbt", "Spark", "Power BI", "AWS / Azure / GCP"]
     certified = "Data Scientist (Ace Connect)"
